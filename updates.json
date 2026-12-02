@@ -1,7 +1,18 @@
 {
   "addons": {
     "application-autofill@local": {
-      "updates": []
+      "updates": [
+        {
+          "version": "0.2.1",
+          "update_link": "https://chu282.github.io/application-autofill-updates/application-autofill-0.2.1.xpi",
+          "update_hash": "sha256:29bc87c60228721e5ea2ca42a4e721d9ad39bc28ac05073cd4a5d1776f1547d8",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        }
+      ]
     }
   }
 }
